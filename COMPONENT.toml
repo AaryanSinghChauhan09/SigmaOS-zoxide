@@ -1,16 +1,22 @@
 [component]
-name = "SigmaOS-zoxide"
-tier = 2
-stability = "beta"
-language = "rust"
-description = "SigmaOS SigmaOS-zoxide component"
-upstream = []
+name = "sigmaos-zoxide"
+kind = "cli_tool"
+version = "0.1.0"
+format = "rust"
+id = "sigmaos-zoxide"
+license = "MIT"
+description = "Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxide."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
 
 [contract]
-provides = ["component"]
+provides = ["directory_jumper"]
 depends_on = []
 
 [maturity]
-status = "Implemented"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Stable"
+test_evidence = "cargo test --offline (8 tests)"
+next_milestone = "Interactive fzf picker"

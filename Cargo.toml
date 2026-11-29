@@ -10,3 +10,7 @@ description = "SigmaOS zoxide component inspired by Linux Mint / Omarchy / Arch 
 [lib]
 name = "sigmaos_zoxide"
 path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-zoxide"
+path = "src/main.rs"
