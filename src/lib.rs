@@ -3,7 +3,7 @@
 //!
 //! Tracks visited directories and ranks them by a frecency score so `z`
 //! can jump to the most likely match — inspired by zoxide (Arch/
-//! Omarchy staple).
+//! SigmaOS staple).
 //!
 //! The database is a plain text file, one record per line:
 //! `count<TAB>last_access_unix<TAB>path`. `count` is the number of

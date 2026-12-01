@@ -2,7 +2,7 @@
 
 Frecency-based directory jumper for SigmaOS — tracks visited
 directories and ranks them so `z <query>` jumps to the most likely
-match. Inspired by zoxide, a staple of Arch and Omarchy setups.
+match. Inspired by zoxide, a staple of Arch and SigmaOS setups.
 
 - **Category:** System
 - **Engine:** cli
