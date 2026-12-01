@@ -45,4 +45,4 @@ Part of the SigmaOS multi-repository component ecosystem.
 
 - [[SigmaOS-sigma-sh]] - SigmaOS shell
 - [[SigmaOS-process-manager]] - Process management
-- [[SigmaOS-omarchy-menu]] - Application launcher
+- [[SigmaOS-menu]] - Application launcher
