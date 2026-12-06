@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-zoxide — frecency-based directory jumper.
 //!
 //! Tracks visited directories and ranks them by a frecency score so `z`
