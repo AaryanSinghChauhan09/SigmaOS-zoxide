@@ -13,9 +13,7 @@ use sigmaos_zoxide::{Zoxide, ZoxideError};
 use std::env;
 use std::process::exit;
 
-fn usage() -> ! {
-    eprintln!(
-        "sigmaos-zoxide — frecency directory jumper\n\
+const USAGE: &str = "sigmaos-zoxide — frecency directory jumper\n\
          \n\
          Usage: sigmaos-zoxide <command> [args...]\n\
          \n\
@@ -25,9 +23,16 @@ fn usage() -> ! {
          \x20 list                   List all tracked dirs by rank\n\
          \x20 remove <dir>           Forget a tracked directory\n\
          \x20 init <shell>           Print shell hook (bash|zsh|fish)\n\
-         \x20 --help, -h             Show this help"
-    );
-    exit(2);
+         \x20 --help, -h             Show this help";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
+    std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn need_arg<'a>(args: &'a [String], cmd: &str) -> &'a str {
@@ -40,7 +45,7 @@ fn need_arg<'a>(args: &'a [String], cmd: &str) -> &'a str {
 fn run() -> Result<(), ZoxideError> {
     let args: Vec<String> = env::args().skip(1).collect();
     if args.is_empty() || args[0] == "--help" || args[0] == "-h" || args[0] == "help" {
-        usage();
+        help();
     }
     let cmd = args[0].as_str();
     let rest = &args[1..];
