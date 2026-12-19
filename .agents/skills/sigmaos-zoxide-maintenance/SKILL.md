@@ -1,6 +1,6 @@
 ---
 name: sigmaos-zoxide-maintenance
-description: Maintain SigmaOS-zoxide (sigmaos): Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxide.
+description: "Maintain SigmaOS-zoxide (sigmaos): Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxide."
 ---
 
 # SigmaOS-zoxide Maintenance & Parity Skill
