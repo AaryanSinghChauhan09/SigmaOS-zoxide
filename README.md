@@ -43,6 +43,6 @@ Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [[SigmaOS-sigma-sh]] - SigmaOS shell
-- [[SigmaOS-process-manager]] - Process management
-- [[SigmaOS-menu]] - Application launcher
+- [SigmaOS-sigma-sh](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-sh) - SigmaOS shell
+- [SigmaOS-process-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-process-manager) - Process management
+- [SigmaOS-menu](https://github.com/AaryanSinghChauhan09/SigmaOS-menu) - Application launcher
