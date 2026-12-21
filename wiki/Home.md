@@ -4,7 +4,7 @@ Frecency-based directory jumper — tracks visited directories and ranks them fo
 
 ## Overview
 
-`SigmaOS-zoxide` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-zoxide` — Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxide. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
