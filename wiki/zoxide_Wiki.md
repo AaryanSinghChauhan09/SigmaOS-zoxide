@@ -4,7 +4,7 @@ Frecency-based directory jumper — tracks visited directories and ranks them fo
 
 ## Component contract
 
-- **Provides:** directory_jumper
+- **Provides:** `directory_jumper`
 - **Maturity:** Stable
 
 ## Engineering principles
