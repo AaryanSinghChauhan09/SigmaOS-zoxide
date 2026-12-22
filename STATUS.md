@@ -1,6 +1,6 @@
 # SigmaOS-zoxide — Status, Connections & AI Agent Development Rules
 
-> **Last Inspected:** 2026-12-08 | **Component ID:** `sigmaos-zoxide` | **License:** `MIT`
+> **Last Inspected:** 2026-12-08 | **Component ID:** `sigmaos-zoxide` | **License:** `GPL-3.0-or-later`
 
 ## 1. Current Working Status
 
