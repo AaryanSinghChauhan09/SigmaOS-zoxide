@@ -1,5 +1,5 @@
 [component]
-name = "sigmaos-zoxide"
+name = "SigmaOS-zoxide"
 kind = "cli_tool"
 version = "0.1.0"
 format = "rust"
