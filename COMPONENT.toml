@@ -4,6 +4,7 @@ kind = "cli_tool"
 version = "0.1.0"
 format = "rust"
 id = "sigmaos-zoxide"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxide."
 
