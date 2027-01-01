@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxi
- Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxi
+ SigmaOS component: Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxi
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
