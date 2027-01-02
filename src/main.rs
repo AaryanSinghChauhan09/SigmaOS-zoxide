@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-zoxide — frecency directory jumper CLI.
 //!
 //! Usage:
