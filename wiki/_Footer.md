@@ -1,0 +1,1 @@
+**SigmaOS-zoxide** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-zoxide) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-zoxide/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
