@@ -1,6 +1,7 @@
 ## SigmaOS-zoxide
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-zoxide — Development Plan
 - [zoxide_Wiki](zoxide_Wiki.md) — SigmaOS-zoxide Component Wiki
 
 ## Fleet
